@@ -1,1 +1,1 @@
-Welcome to the crowdin-synchronization wiki!
+This Wiki documents the functionality of **crowdin-synchronization**'s **Download** and **Upload** GitHub Actions, used and specifically made for the [OBS Studio Repository](https://github.com/obsproject/obs-studio).
