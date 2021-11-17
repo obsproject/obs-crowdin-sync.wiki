@@ -24,12 +24,12 @@ The action builds the Crowdin project, downloads the newest build and extracts `
 
 ### 2. Update `AUTHORS`
 
-This file will be overwritten with a list of the Git contributors and Crowdin translators sorted by most commits or most submitted words in their combined translations. The used Git command is `git shortlog --all -sn --no-merges` and banned or `REMOVED_USER`s are excluded from the translators.
+This file will be overwritten with a list of Git contributors and Crowdin translators sorted by most commits/most submitted words. `git shortlog --all -sn --no-merges` is used for the Git ranking. Banned or `REMOVED_USER`s + users with 0 submitted translations and approvals are excluded from the translators list.
 
 ### 3. Update `UI/data/locale.ini`
 
-- If a language is present, remove it if the translation progress is less than 30%.
-- If a language is not present, add it if it has more than 60%.
+- If a language is present, it will be removed it its translation progress is less than 30%.
+- If a language is not present, it will be added if its translation progress is more than 60%.
 
 The language name will be updated for all languages and will be taken from the `Language` string in a `UI/data/locale/` file. If it's missing, remove the language from the list.
 
