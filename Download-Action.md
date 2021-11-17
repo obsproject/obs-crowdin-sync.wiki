@@ -28,7 +28,7 @@ This file will be overwritten with a list of Git contributors and Crowdin transl
 
 ### 3. Update `UI/data/locale.ini`
 
-- If a language is present, it will be removed it its translation progress is less than 30%.
+- If a language is present, it will be removed if its translation progress is less than 30%.
 - If a language is not present, it will be added if its translation progress is more than 60%.
 
 The language name will be updated for all languages and will be taken from the `Language` string in a `UI/data/locale/` file. If it's missing, remove the language from the list.
