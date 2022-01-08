@@ -1,5 +1,7 @@
 The Download Action automates the update process of authors, the list of selectable languages and most importantly translations for all plugins, submodules, and other instances where translatable content is present.
 
+## Features
+
 ### 1. Update translations in `/locale/` directories
 
 This includes the directories:
