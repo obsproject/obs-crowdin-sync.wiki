@@ -1,4 +1,4 @@
-The Upload Action automates the update process of source files in the Crowdin project.
+The Upload Action automates the synchronization process from GitHub to the Crowdin project by updating the source files.
 
 ## Notice
 
