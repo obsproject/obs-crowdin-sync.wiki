@@ -1,4 +1,4 @@
-The Download Action automates the update process of authors, the list of selectable languages and most importantly translations for all plugins, submodules, and other instances where translatable content is present.
+The Download Action automates the synchronization process from Crowdin to the GitHub repository by updating the authors and translations.
 
 ## Features
 
