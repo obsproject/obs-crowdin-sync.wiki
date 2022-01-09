@@ -20,5 +20,5 @@ Translators need to spend valuable time re-translating these strings and inactiv
 
 Through an overengineered workaround: (there is more to this story but nobody will understand either way)
 
-1. Before updating the file on Crowdin, revert textual changes and keep the translations for changed (moved) strings.
+1. Revert textual changes and keep the translations for changed (moved) strings and then update the file on Crowdin.
 2. If there have been textual changes, update the file on Crowdin again, but this time with the textual changes and without keeping translations.
