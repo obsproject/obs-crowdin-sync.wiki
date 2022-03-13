@@ -34,9 +34,9 @@ Banned or `REMOVED_USER`s + users with 0 submitted translations and approvals ar
 
 Rules:
 
-- If a language is present, it will be removed if its translation progress is less than 30%.
-- If a language is not present, it will be added if its translation progress is more than 60%.
-- If there is no translation for the `Language` string in the corresponding `UI/data/locale/*.ini` file, remove the language.
+- If the language is present & its translation progress is less than 30%, remove it.
+- If the language is not present & its translation progress is more than 60%, add it.
+- If there is no translation for the `Language` string in the corresponding `UI/data/locale/*.ini` file, remove it.
 
 The translation files of a removed language are kept, as long as the language exists on Crowdin.
 
