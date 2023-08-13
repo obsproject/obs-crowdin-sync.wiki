@@ -9,7 +9,6 @@ This includes the directories:
 - `UI/data/locale/`
 - `UI/frontend-plugins/*/data/locale/`
 - `plugins/*/data/locale/`
-- `plugins/enc-amf/resources/locale/`
 - `plugins/mac-virtualcam/src/obs-plugin/data/locale/`
 
 The action processes these files the following:
